@@ -120,9 +120,7 @@ Proje, Avrupa NACE (Nomenclature of Economic Activities) kodlarını kullanarak 
 - Veri yapısını koruyarak güncellemeler yapın
 - Test verilerini `data/mock.json` dosyasında saklayın
 
-## 📝 Lisans
 
-Bu proje MIT lisansı altında lisanslanmıştır.
 
 ## 🤝 Katkıda Bulunma
 
@@ -132,18 +130,6 @@ Bu proje MIT lisansı altında lisanslanmıştır.
 4. Branch'inizi push edin (`git push origin feature/AmazingFeature`)
 5. Pull Request oluşturun
 
-## 📞 İletişim
 
-- **Proje Sahibi**: IndustryBridge Team
-- **E-posta**: info@industrybridge.com
-- **Website**: https://industrybridge.com
-
-## 🙏 Teşekkürler
-
-- Çukurova Üniversitesi Teknokent
-- TTO ekibi
-- Geliştirici ekibi
-
----
 
 **Not**: Bu proje demo amaçlıdır ve gerçek veriler kullanılmamalıdır.
