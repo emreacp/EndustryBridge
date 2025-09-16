@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akademisyen Kayıt | IndustryBridge</title>
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+
+<body class="bg-background text-text-primary">
+
+<!-- Ortak Navbar -->
+<div id="navbar-container"></div>
+<script type="module" src="/js/navbar.js"></script>
+
+  <!-- Form -->
+  <section class="form-container container">
+    <div class="form-header">
+      <h1 class="form-title">Akademisyen Kayıt</h1>
+      <img src="../assets/img/cukurova-teknokent-logo.svg" alt="Çukurova Teknokent" class="form-logo" />
+    </div>
+
+    <form class="grid-form" action="/api/register/academic" method="POST">
+      <div class="form-group">
+        <label>Ad Soyad</label>
+        <input type="text" name="full_name" class="form-input" required>
+      </div>
+      <div class="form-group">
+        <label>Ünvan</label>
+        <select name="title" class="form-input" required>
+          <option value="">Ünvan seçiniz</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Üniversite</label>
+        <select id="university" name="university" class="form-input" required>
+          <option value="">Üniversite seçin</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>E-posta</label>
+        <input type="email" name="email" class="form-input" required>
+      </div>
+      <div class="form-group">
+        <label>Bölüm</label>
+        <select id="department" name="department" class="form-input" required>
+          <option value="">Önce üniversite seçin</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>ORCID</label>
+        <input type="text" name="orcid" class="form-input">
+      </div>
+      <div class="form-group">
+        <label>Telefon</label>
+        <input type="tel" name="phone" class="form-input">
+      </div>
+      <div class="form-group">
+        <label>Google Scholar URL</label>
+        <input type="url" name="scholar_url" class="form-input">
+      </div>
+
+     
+      <div class="form-group" style="grid-column: span 2;">
+        <label>Uzmanlık Alanları</label>
+        <button type="button" class="btn-secondary">+ Alan Ekle</button>
+      </div>
+
+      
+      <div class="form-actions">
+        <button type="submit" class="btn-primary">Kaydet</button>
+        <button type="reset" class="btn-secondary">İptal</button>
+      </div>
+    </form>
+  </section>
+
+  <script src="../js/academic-register-form.js"></script>
+<div id="footer-container"></div>
+<script src="../js/footer.js"></script>
+
+</body>
+
+</html>

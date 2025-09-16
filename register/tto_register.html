@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TTO Kayıt | IndustryBridge</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+
+<body class="bg-background text-text-primary">
+
+    <!-- Ortak Navbar -->
+<div id="navbar-container"></div>
+<script type="module" src="/js/navbar.js"></script>
+
+    <!-- Form -->
+    <section class="form-container container">
+        <div class="form-header">
+            <h1 class="form-title">TTO Kayıt</h1>
+            <img src="../assets/img/cukurova-teknokent-logo.svg" alt="Çukurova Teknokent" class="form-logo" />
+        </div>
+
+        <form class="grid-form" action="/api/register/tto" method="POST">
+            <div class="form-group">
+                <label>TTO Adı</label>
+                <input type="text" name="tto_name" class="form-input" required>
+            </div>
+            <div class="form-group">
+                <label>Web Sitesi</label>
+                <input type="url" name="website" class="form-input">
+            </div>
+            <div class="form-group">
+                <label>Mail Adresi</label>
+                <input type="email" name="email" class="form-input" required>
+            </div>
+            <div class="form-group">
+                <label>Telefon Numarası</label>
+                <input type="tel" name="phone" class="form-input">
+            </div>
+
+            <!-- TTO Uzmanları -->
+            <div class="form-group" style="grid-column: span 2;">
+                <label>TTO Uzmanları</label>
+                <button type="button" class="btn-secondary">+ Uzman Ekle</button>
+            </div>
+
+            <!-- Butonlar -->
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">Kaydet</button>
+                <button type="reset" class="btn-secondary">İptal</button>
+            </div>
+        </form>
+    </section>
+<div id="footer-container"></div>
+<script src="../js/footer.js"></script>
+
+</body>
+
+
+</html>

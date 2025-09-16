@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kurum Kayıt | IndustryBridge</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+
+<body class="bg-background text-text-primary">
+
+ <!-- Ortak Navbar -->
+<div id="navbar-container"></div>
+<script type="module" src="/js/navbar.js"></script>
+    <!-- Form -->
+    <section class="form-container container">
+        <div class="form-header">
+            <h1 class="form-title">Kurum Kayıt</h1>
+            <img src="../assets/img/cukurova-teknokent-logo.svg" alt="Çukurova Teknokent" class="form-logo" />
+        </div>
+
+        <form class="grid-form" action="/api/register/company" method="POST">
+            <div class="form-group">
+                <label>Kurum Adı</label>
+                <input type="text" name="company_name" class="form-input" required>
+            </div>
+            <!-- Sektör -->
+            <div class="form-group">
+                <label>Sektör</label>
+                <select name="sector" id="sector" class="form-input" required>
+                    <option value="">Sektör seçin</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>VKN</label>
+                <input type="text" name="vkn" class="form-input">
+            </div>
+            <!-- NACE Kodu -->
+            <div class="form-group">
+                <label>NACE Kodu</label>
+                <select name="nace_code" id="nace_code" class="form-input">
+                    <option value="">NACE kodu seçin</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Web Sitesi</label>
+                <input type="url" name="website" class="form-input">
+            </div>
+            <div class="form-group">
+                <label>E-posta</label>
+                <input type="email" name="email" class="form-input">
+            </div>
+
+            <div class="form-group">
+                <label>Şehir</label>
+                <input type="text" name="city" class="form-input">
+            </div>
+            <div class="form-group">
+                <label>Telefon Numarası</label>
+                <input type="tel" name="phone" class="form-input">
+            </div>
+
+            <!-- Sektör Çalışanları -->
+            <div class="form-group" style="grid-column: span 2;">
+                <label><strong>Sektör Çalışanları</strong></label>
+                <button type="button" class="btn-secondary">+ Çalışan Ekle</button>
+            </div>
+
+            <!-- Butonlar -->
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">Kaydet</button>
+                <button type="reset" class="btn-secondary">İptal</button>
+            </div>
+        </form>
+    </section>
+
+    <script src="../js/company-register-form.js"></script>
+<div id="footer-container"></div>
+<script src="../js/footer.js"></script>
+
+
+</body>
+
+</html>

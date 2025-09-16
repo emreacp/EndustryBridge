@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorun Kayıt | IndustryBridge</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <!-- Tagify veya çoklu kategori desteği gerekiyorsa buraya eklenecek -->
+</head>
+
+<body class="bg-background text-text-primary">
+
+<!-- Ortak Navbar -->
+<div id="navbar-container"></div>
+<script type="module" src="/js/navbar.js"></script>
+
+  <!-- Form -->
+  <section class="form-container container">
+    <div class="form-header">
+      <h1 class="form-title">⚠️ Sorun Kayıt</h1>
+      <img src="../assets/img/cukurova-teknokent-logo.svg" alt="Çukurova Teknokent" class="form-logo" />
+    </div>
+
+    <form class="grid-form" action="/api/issues/new" method="POST" enctype="multipart/form-data">
+      <!-- Başlık -->
+      <div class="form-group" style="grid-column: span 2;">
+        <label>Başlık</label>
+        <input type="text" name="title" class="form-input" required>
+      </div>
+
+      <!-- Kategoriler -->
+      <div class="form-group" style="grid-column: span 2;">
+        <label>Kategoriler</label>
+        <input name="categories" id="categoryInput" class="form-input" placeholder="Kategori girin..." />
+
+        <!-- Tagify CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/@yaireo/tagify/dist/tagify.css" rel="stylesheet" />
+
+        <!-- Tagify JS -->
+        <script src="https://cdn.jsdelivr.net/npm/@yaireo/tagify"></script>
+
+      </div>
+
+      <!-- Açıklama -->
+      <div class="form-group" style="grid-column: span 2;">
+        <label>Açıklama</label>
+        <textarea name="description" class="form-input" rows="4" required></textarea>
+      </div>
+
+      <!-- Dosya Yükleme -->
+      <div class="form-group" style="grid-column: span 2;">
+        <label>Ekler</label>
+
+        <!-- Burada label’ı tamamen kapsayıcı div içine alıyoruz -->
+        <div id="drop-area" class="upload-area" onclick="document.getElementById('fileElem').click()">
+          <input type="file" id="fileElem" multiple style="display:none" />
+          <p>📎 Dosyaları buraya sürükleyin<br>veya yüklemek için tıklayın</p>
+        </div>
+
+        <ul id="file-list" class="file-list"></ul>
+      </div>
+
+
+      <!-- Seçilen dosyalar -->
+      <ul id="file-list" class="file-list"></ul>
+      </div>
+
+
+
+      <!-- Butonlar -->
+      <div class="form-actions">
+        <button type="submit" class="btn-primary">Kaydet</button>
+        <button type="reset" class="btn-secondary">İptal</button>
+      </div>
+    </form>
+  </section>
+
+  <script>
+    const dropArea = document.getElementById("drop-area");
+    const fileInput = document.getElementById("fileElem");
+    const fileList = document.getElementById("file-list");
+
+    let files = [];
+
+    // Görsel efekt
+    ['dragenter', 'dragover'].forEach(eventName => {
+      dropArea.addEventListener(eventName, (e) => {
+        e.preventDefault();
+        dropArea.classList.add('dragover');
+      });
+    });
+
+    ['dragleave', 'drop'].forEach(eventName => {
+      dropArea.addEventListener(eventName, (e) => {
+        e.preventDefault();
+        dropArea.classList.remove('dragover');
+      });
+    });
+
+    dropArea.addEventListener('drop', (e) => {
+      const droppedFiles = Array.from(e.dataTransfer.files);
+      handleFiles(droppedFiles);
+    });
+
+    fileInput.addEventListener('change', (e) => {
+      handleFiles(Array.from(e.target.files));
+    });
+
+    function handleFiles(files) {
+      const fileList = document.getElementById('file-list');
+      fileList.innerHTML = '';
+
+      const maxFiles = 3;
+
+      if (files.length > maxFiles) {
+        alert(`En fazla ${maxFiles} dosya yükleyebilirsiniz.`);
+        return;
+      }
+
+      for (let i = 0; i < files.length; i++) {
+        const li = document.createElement('li');
+        li.textContent = files[i].name;
+        fileList.appendChild(li);
+      }
+    }
+
+  </script>
+
+  <script>
+    const input = document.querySelector('#categoryInput');
+    const tagify = new Tagify(input, {
+      whitelist: [
+        "Makine Mühendisliği", "Destek Programı",
+        "Biyoteknoloji", "Yapay Zeka", "Enerji", "Tasarım", "Finans"
+      ],
+      dropdown: {
+        enabled: 0,
+        maxItems: 10,
+        closeOnSelect: false
+      }
+    });
+  </script>
+<div id="footer-container"></div>
+<script src="../js/footer.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sektör Paneli</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <style>
+    .academic-list{ display:grid; grid-template-columns: repeat(auto-fill, minmax(280px,1fr)); gap:16px; }
+    .academic-card{ display:flex; flex-direction:column; height:100%; }
+    .academic-card .button-group{ margin-top:auto; }
+  </style>
+</head>
+<body>
+  <div id="navbar-container"></div>
+  <script type="module" src="/js/navbar.js"></script>
+
+  <section class="hero-section">
+    <h1 class="hero-title">Sektör Kontrol Paneli</h1>
+    <p>Yayınladığınız sorunları takip edin ve akademisyen seçimini yönetin.</p>
+  </section>
+
+  <div class="center-text" style="margin: 3rem auto 1rem; text-align: center;">
+    <a href="../register/issue_register.html" class="btn-primary" style="font-size: 1.1rem; padding: 0.75rem 2rem;">+ Yeni Sorun Ekle</a>
+  </div>
+
+  <main class="container">
+    <h2 class="section-title">Yayınladığınız Sorunlar</h2>
+    <div class="card-grid" id="issue-list"></div>
+
+    <section id="ongoing-section" class="issue-bar" style="margin-top:4rem;">
+      <header class="issue-bar-header" onclick="toggleSection('ongoing')">Devam Eden Süreçler</header>
+      <div id="ongoing-body" class="issue-bar-body">
+        <div class="card-grid" id="ongoing-issue-list"></div>
+      </div>
+    </section>
+
+    <section id="past-section" class="issue-bar" style="margin-top:2rem;">
+      <header class="issue-bar-header" onclick="toggleSection('past')">Tamamlanan Süreçler</header>
+      <div id="past-body" class="issue-bar-body">
+        <div class="card-grid" id="past-issue-list"></div>
+      </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="academic-modal" class="modal-overlay" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="academic-name">
+      <div class="modal-content modal-flex">
+        <button class="modal-close" onclick="closeAcademicModal()" aria-label="Kapat">×</button>
+        <div class="modal-header between">
+          <h2 id="academic-name">Akademisyen Bilgisi</h2>
+          <img src="../assets/img/cukurova-teknokent-logo.svg" alt="Çukurova Teknokent" class="form-logo" />
+        </div>
+        <div class="modal-section">
+          <div class="modal-box full-width" id="academic-details"></div>
+        </div>
+      
+      </div>
+    </div>
+
+    <!-- Düzenle Modal -->
+    <div id="edit-modal" class="modal-overlay" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="edit-title">
+      <div class="modal-content">
+        <button class="modal-close" onclick="closeEditModal()" aria-label="Kapat">×</button>
+        <div class="modal-header between">
+          <h2>Sorunu Düzenle</h2>
+          <img src="../assets/img/cukurova-teknokent-logo.svg" alt="Çukurova Teknokent" class="form-logo">
+        </div>
+        <div class="modal-section">
+          <div class="modal-box full-width">
+            <label class="form-label">Başlık</label>
+            <input id="edit-title" class="form-input" placeholder="Sorun başlığı"/>
+            <label class="form-label">Açıklama</label>
+            <textarea id="edit-desc" class="form-input" rows="4" placeholder="Sorunun açıklaması"></textarea>
+            <label class="form-label">Öncelik (1-5)</label>
+            <input id="edit-sev" type="number" min="1" max="5" class="form-input" />
+          </div>
+        </div>
+        <div class="button-group">
+          <button class="btn-primary" onclick="saveEdit()">Kaydet</button>
+          <button class="btn-secondary" onclick="closeEditModal()">Vazgeç</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+ <div id="footer-container"></div>
+  <script src="/js/footer.js"></script>
+  <script type="module" src="/js/sector.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!--Base sayfa yapım-->
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{Sayfa Başlığı}}</title>
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero-section">
+    <h1 class="hero-title">{{Sayfa Başlığı}}</h1>
+    <p>{{Açıklama veya Hoş geldiniz mesajı}}</p>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+    <!-- Bölüm Başlığı -->
+    <h2>{{Bölüm Başlığı}}</h2>
+
+    <!-- İçerik Grid Yapısı -->
+    <div class="card-grid">
+      <!-- Her içerik bir kart -->
+      <div class="card">
+        <h3>{{Kart Başlığı}}</h3>
+        <p>{{Kart açıklaması}}</p>
+        <a href="#" class="btn-primary">Ana İşlem</a>
+        <a href="#" class="btn-secondary">Alternatif</a>
+      </div>
+
+      <!-- Kartlar devam edebilir... -->
+    </div>
+
+    <!-- Yeni Bölüm -->
+    <h2 style="margin-top: 4rem;">{{Alt Başlık}}</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>{{Durum Kartı}}</h3>
+        <p>{{Açıklama}}</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    &copy; 2025 IndustryBridge. Tüm Hakları Saklıdır.
+  </footer>
+
+</body>
+</html>

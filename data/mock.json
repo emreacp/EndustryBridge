@@ -1,0 +1,659 @@
+{
+  "Organizations": [
+    {
+      "_id": "org_0f7c7c33",
+      "name": "ABC Makina A.Ş.",
+      "sector": "Makine ve Ekipman İmalatı",
+      "nace_codes": [
+        "16.28.02"
+      ],
+      "VKN":15151515,
+      "contact": {
+        "website": "https://www.abcmakina.com",
+        "email": "info@abcmakina.com",
+        "phone": "‪+90-212-000-0000‬",
+        "address": "Organize Sanayi Bölgesi 123. Cad. No:45",
+        "city": "Adana",
+        "country": "TR"
+      },
+      "updated_at": "2025-07-25T09:30:00+03:00"
+    },
+    {
+      "_id": "org_xyz123",
+      "name": "DEF Tekstil San. Tic. A.Ş.",
+      "sector": "Tekstil ve Konfeksiyon",
+      "nace_codes": [
+        "13.10.01"
+      ],
+      "VKN": 25252525,
+      "contact": {
+        "website": "https://www.deftekstil.com",
+        "email": "info@deftekstil.com",
+        "phone": "‪+90-322-444-5555‬",
+        "address": "Tekstil OSB 5. Sokak No:12",
+        "city": "Adana",
+        "country": "TR"
+      },
+      "updated_at": "2025-07-20T14:15:00+03:00"
+    },
+    {
+      "_id": "org_ghi456",
+      "name": "GHI Elektronik Ltd. Şti.",
+      "sector": "Elektronik ve Bilgisayar",
+      "nace_codes": [
+        "26.11.01"
+      ],
+      "VKN": 35353535,
+      "contact": {
+        "website": "https://www.ghielektronik.com",
+        "email": "info@ghielektronik.com",
+        "phone": "‪+90-322-777-8888‬",
+        "address": "Teknoloji Geliştirme Bölgesi A Blok",
+        "city": "Adana",
+        "country": "TR"
+      },
+      "updated_at": "2025-08-01T11:30:00+03:00"
+    }
+  ],
+  "Sector_Employees": [
+    {
+      "_id": "emp_5a12f9d0",
+      "full_name": "Mehmet Yılmaz",
+      "contact": {
+        "email": "m.yilmaz@abcmakina.com",
+        "phone": "‪+90-532-111-2233‬"
+      },
+      "employment": {
+        "organization_id": "org_0f7c7c33",
+        "organization_name": "ABC Makina A.Ş.",
+        "department": "Ar-Ge",
+        "title": "Ür-Ge Mühendisi",
+        "status": "active",
+        "start_date": "2022-03-01"
+      },
+      "sectors": {
+        "employee_sector": "Makine Tasarımı",
+        "organization_sector": "Makine ve Ekipman İmalatı",
+        "nace_code": "16.28.02"
+      },
+      "stats": {
+        "solved_issue_ids": [],
+        "ongoing_issue_ids": []
+      },
+      "created_at": "2025-07-20T10:00:00+03:00",
+      "updated_at": "2025-07-20T10:00:00+03:00"
+    },
+    {
+      "_id": "emp_textile01",
+      "full_name": "Ayşe Kaya",
+      "contact": {
+        "email": "sector@deftekstil.com",
+        "phone": "‪+90-533-222-3344‬"
+      },
+      "employment": {
+        "organization_id": "org_xyz123",
+        "organization_name": "DEF Tekstil San. Tic. A.Ş.",
+        "department": "Kalite Kontrol",
+        "title": "Kalite Mühendisi",
+        "status": "active",
+        "start_date": "2021-06-15"
+      },
+      "sectors": {
+        "employee_sector": "Tekstil Kalite",
+        "organization_sector": "Tekstil ve Konfeksiyon",
+        "nace_code": "13.10.01"
+      },
+      "stats": {
+        "solved_issue_ids": [],
+        "ongoing_issue_ids": []
+      },
+      "created_at": "2025-07-15T09:30:00+03:00",
+      "updated_at": "2025-07-15T09:30:00+03:00"
+    },
+    {
+      "_id": "emp_electronic01",
+      "full_name": "Ali Özkan",
+      "contact": {
+        "email": "a.ozkan@ghielektronik.com",
+        "phone": "‪+90-534-333-4455‬"
+      },
+      "employment": {
+        "organization_id": "org_ghi456",
+        "organization_name": "GHI Elektronik Ltd. Şti.",
+        "department": "Ar-Ge",
+        "title": "Elektronik Mühendisi",
+        "status": "active",
+        "start_date": "2023-01-10"
+      },
+      "sectors": {
+        "employee_sector": "Elektronik Tasarım",
+        "organization_sector": "Elektronik ve Bilgisayar",
+        "nace_code": "26.11.01"
+      },
+      "stats": {
+        "solved_issue_ids": [],
+        "ongoing_issue_ids": []
+      },
+      "created_at": "2025-08-01T13:00:00+03:00",
+      "updated_at": "2025-08-01T13:00:00+03:00"
+    }
+  ],
+  "tto_users": [
+    {
+     "_id": "tto_f3a01",
+     "full_name": "Zeynep Korkmaz",
+     "avatar_url":"/assets/avatars/zeynep-avtr.svg",
+     "contact": {
+        "email": "tto@industrybridge.com",
+       "phone": "+90-532-000-0000"
+     },
+     "position": "Kıdemli TTO Uzmanı",
+     "organization": "IndustryBridge Merkezi"
+    }
+  ],
+  "academics": [
+    {
+      "academics_id": "ac_2c98bd77",
+      "full_name": "Doç. Dr. Mehmet Demir",
+      "avatar_url": "/assets/avatars/emre-avtr.svg",
+      "contact": {
+        "email": "mehmet.demir@cu.edu.tr",
+        "phone": "+90-212-555-6677"
+      },
+      "affiliation": {
+        "university": "Cukurova Üniversitesi",
+        "faculty": "Makina Fakültesi",
+        "department": "Malzeme ve İmalat Mühendisliği"
+      },
+      "expertise": [
+        {
+          "field": "Isıl İşlem ve Metalurji",
+          "keywords": [
+            "martenzit",
+            "sertleştirme",
+            "çentik etkisi",
+            "çatlak analizi"
+          ],
+          "nace_related": [
+            "16.28",
+            "16.28.4"
+          ]
+        },
+        {
+          "field": "Hata Analizi",
+          "keywords": [
+            "kırılma mekaniği",
+            "SEM",
+            "kök neden analizi"
+          ],
+          "nace_related": [
+            "16.28",
+            "16.33"
+          ]
+        }
+      ],
+      "profiles": {
+        "avesis_url": "https://avesis.cu.edu.tr/mehmet.demir",
+        "orcid": "0000-0002-1234-5678",
+        "google_scholar": "-----"
+      },
+      "stats": {
+        "solved_issue_ids": [
+          "iss_c9a3f012",
+          "iss_b2b1d026"
+        ],
+        "ongoing_issue_ids": []
+      },
+      "created_at": "2025-06-10T14:00:00+03:00",
+      "updated_at": "2025-07-22T16:45:00+03:00"
+    },
+    {
+      "academics_id": "ac_11aa22bb",
+      "full_name": "Prof. Dr. Ayşe Yılmaz",
+      "avatar_url":"/assets/avatars/eda-avtr.svg",
+      "contact": {
+        "email": "academic@cu.edu.tr",
+        "phone": "+90-555-222-3344"
+      },
+      "affiliation": {
+        "university": "Cukurova Üniversitesi",
+        "faculty": "Makina Fakültesi",
+        "department": "Makine Mühendisliği"
+      },
+      "expertise": [
+        {
+          "field": "Makine Dinamiği",
+          "keywords": [
+            "titreşim",
+            "dişli",
+            "ısıl işlem",
+            "malzeme yorgunluğu"
+          ],
+          "nace_related": [
+            "16.28"
+          ]
+        }
+      ],
+      "profiles": {
+        "avesis_url": "https://avesis.cu.edu.tr/ayse.yilmaz",
+        "orcid": "0000-0003-5678-9101",
+        "google_scholar": "-----"
+      },
+      "stats": {
+        "solved_issue_ids": [
+          "iss_old_001"
+        ],
+        "ongoing_issue_ids": []
+      },
+      "created_at": "2025-05-15T10:00:00+03:00",
+      "updated_at": "2025-07-20T14:30:00+03:00"
+    },
+    {
+      "academics_id": "ac_textile01",
+      "full_name": "Dr. Fatma Özdemir",
+      "avatar_url":"/assets/avatars/zeynep-avtr.svg",
+      "contact": {
+        "email": "fatma.ozdemir@cu.edu.tr",
+        "phone": "+90-322-333-4455"
+      },
+      "affiliation": {
+        "university": "Cukurova Üniversitesi",
+        "faculty": "Tekstil Mühendisliği Fakültesi",
+        "department": "Tekstil Mühendisliği"
+      },
+      "expertise": [
+        {
+          "field": "Tekstil Kimyası",
+          "keywords": [
+            "boyama",
+            "apre",
+            "renk tutmazlığı",
+            "kimyasal analiz"
+          ],
+          "nace_related": [
+            "13.10"
+          ]
+        },
+        {
+          "field": "Kalite Kontrol",
+          "keywords": [
+            "test metotları",
+            "standart",
+            "hata analizi"
+          ],
+          "nace_related": [
+            "13.10",
+            "13.20"
+          ]
+        }
+      ],
+      "profiles": {
+        "avesis_url": "https://avesis.cu.edu.tr/fatma.ozdemir",
+        "orcid": "0000-0004-1122-3344",
+        "google_scholar": "-----"
+      },
+      "stats": {
+        "solved_issue_ids": [],
+        "ongoing_issue_ids": []
+      },
+      "created_at": "2025-07-01T11:00:00+03:00",
+      "updated_at": "2025-07-01T11:00:00+03:00"
+    },
+    {
+      "academics_id": "ac_electronic01",
+      "full_name": "Prof. Dr. Hasan Çelik",
+      "avatar_url":"/assets/avatars/onur-avtr.svg",
+      "contact": {
+        "email": "hasan.celik@cu.edu.tr",
+        "phone": "+90-322-444-5566"
+      },
+      "affiliation": {
+        "university": "Cukurova Üniversitesi",
+        "faculty": "Mühendislik Fakültesi",
+        "department": "Elektrik-Elektronik Mühendisliği"
+      },
+      "expertise": [
+        {
+          "field": "Güç Elektroniği",
+          "keywords": [
+            "inverter",
+            "regülatör",
+            "EMC",
+            "güç kalitesi"
+          ],
+          "nace_related": [
+            "26.11",
+            "27.11"
+          ]
+        },
+        {
+          "field": "Kontrol Sistemleri",
+          "keywords": [
+            "PID",
+            "mikroişlemci",
+            "sensör"
+          ],
+          "nace_related": [
+            "26.11"
+          ]
+        }
+      ],
+      "profiles": {
+        "avesis_url": "https://avesis.cu.edu.tr/hasan.celik",
+        "orcid": "0000-0005-2233-4455",
+        "google_scholar": "-----"
+      },
+      "stats": {
+        "solved_issue_ids": [
+          "iss_elec_old01"
+        ],
+        "ongoing_issue_ids": []
+      },
+      "created_at": "2025-06-20T09:00:00+03:00",
+      "updated_at": "2025-07-25T16:00:00+03:00"
+    }
+  ],
+  "issues": [
+    {
+      "_id": "iss_e1b4a8f5",
+      "issue_title": "Isıl işlem sonrası dişlide çatlak oluşumu",
+      "issue_description": "CNC sonrası dişli üzerinde ısıl işlemden sonra mikroskobik çatlaklar görülüyor. Ürünlerde erken arıza riski var.",
+      "employee_id": "emp_textile01",
+      "organization_id": "org_0f7c7c33",
+      "unit_related": true,
+      "since": "2025-05-10",
+      "completed": true,
+      "severity": 4,
+      "status": "academic_accepted",
+      "matching": {
+        "ai_suggested_at": "2025-07-28T09:46:12+03:00",
+        "candidates": [
+          {
+            "academic_id": "ac_2c98bd77",
+            "score": 0.86,
+            "reason": [
+              "Uzmanlık alanı: Isıl İşlem",
+              "NACE uyumu: 16.28.4"
+            ],
+            "criteria": {
+              "keywords_matched": [
+                "çatlak",
+                "sertleştirme",
+                "hata analizi"
+              ]
+            }
+          },
+          {
+            "academic_id": "ac_11aa22bb",
+            "score": 0.71,
+            "reason": [
+              "Benzer vaka deneyimi"
+            ],
+            "criteria": {
+              "keywords_matched": [
+                "dişli",
+                "ısıl işlem"
+              ]
+            }
+          }
+        ],
+        "assigned_academic_id": null,
+        "assigned_at": "2025-07-28T09:47:00+03:00"
+      },
+      "tto_review": {
+        "tto_user_id": "tto_f3a01",
+        "approved": true,
+        "reject_reason": null,
+        "reviewed_at": "2025-07-28T10:05:00+03:00"
+      },
+      "academic_notification": {
+        "notified_at": "2025-07-28T10:06:30+03:00",
+        "accepted": true,
+        "decline_reason": null,
+        "responded_at": "2025-07-28T10:20:00+03:00"
+      },
+      "resolution": {
+        "resolved": true,
+        "resolved_at": "2025-08-05T16:30:00+03:00",
+        "solution_summary": "Isıl işlem parametrelerinde (temperleme süresi + banyo sıcaklığı) optimizasyon ve ön tavlama eklendi; çatlak gözlenmedi.",
+        "reassignment_requested": false,
+        "not_resolved_reason": null
+      },
+      "created_at": "2025-07-28T09:45:00+03:00",
+      "updated_at": "2025-08-06T11:00:00+03:00"
+    },
+    {
+      "_id": "iss_pending_001",
+      "issue_title": "Reduktör Gürültü Problemi",
+      "issue_description": "Yeni ürettiğimiz reduktörlerde standart dB seviyelerinin üzerinde gürültü oluşuyor. Müşteri şikayetleri artıyor ve kalite testlerini geçemiyor.",
+      "employee_id": "emp_textile02",
+      "organization_id": "org_0f7c7c33",
+      "unit_related": false,
+      "since": "2025-08-01",
+      "completed":false,
+      "severity": 3,
+      "status": "waiting_tto",
+      "matching": {
+        "ai_suggested_at": "2025-08-06T14:30:00+03:00",
+        "candidates": [
+          {
+            "academic_id": "ac_textile01",
+            "score": 0.92,
+            "reason": [
+              "Makine Dinamiği uzmanlığı",
+              "Titreşim ve gürültü analizi deneyimi",
+              "NACE kod uyumu: 16.28"
+            ],
+            "criteria": {
+              "keywords_matched": [
+                "titreşim",
+                "dişli",
+                "malzeme yorgunluğu"
+              ]
+            }
+          },
+          {
+            "academic_id": "ac_2c98bd77",
+            "score": 0.73,
+            "reason": [
+              "Hata analizi deneyimi",
+              "Makine parçaları konusunda tecrübe"
+            ],
+            "criteria": {
+              "keywords_matched": [
+                "hata analizi",
+                "SEM"
+              ]
+            }
+          }
+        ],
+        "assigned_academic_id": "ac_textile01",
+        "assigned_at": "2025-08-06T14:35:00+03:00"
+      },
+      "created_at": "2025-08-06T14:00:00+03:00",
+      "updated_at": "2025-08-06T14:35:00+03:00"
+    },
+    {
+      "_id": "iss_pending_002",
+      "issue_title": "Kumaş Boyama Renk Tutmazlığı",
+      "issue_description": "Son partide ürettiğimiz pamuklu kumaşlarda boyama sonrası renk tutmazlığı problemi yaşıyoruz. Yıkama testlerinde renkler akıyor ve müşteriye teslim edemiyoruz.",
+      "employee_id": "emp_textile02",
+      "organization_id": "org_xyz123",
+      "unit_related": true,
+      "since": "2025-08-04",
+      "completed": true,
+      "severity": 4,
+      "status": "in_progress",
+      "matching": {
+        "ai_suggested_at": "2025-08-06T16:15:00+03:00",
+        "candidates": [
+          {
+            "academic_id": "ac_textile01",
+            "accepted": true,
+            "score": 0.95,
+            "reason": [
+              "Tekstil Kimyası uzmanlığı",
+              "Boyama ve renk tutmazlığı deneyimi",
+              "NACE kod tam uyumu: 13.10"
+            ],
+            "criteria": {
+              "keywords_matched": [
+                "boyama",
+                "renk tutmazlığı",
+                "kimyasal analiz"
+              ]
+            }
+          }
+        ],
+        "assigned_academic_id": "ac_textile01",
+        "assigned_at": "2025-08-06T16:20:00+03:00"
+      },
+      "created_at": "2025-08-06T16:00:00+03:00",
+      "updated_at": "2025-08-06T16:20:00+03:00"
+    },
+    {
+      "_id": "iss_pending_003",
+      "issue_title": "Güç Kaynağı EMC Test Hatası",
+      "issue_description": "Yeni geliştirdiğimiz anahtarlama güç kaynağında elektromanyetik uyumluluk (EMC) testlerinde istenmeyen radyasyon emisyonları tespit ediliyor. CE sertifikasyonu alamıyoruz.",
+      "employee_id": "emp_textile01",
+      "organization_id": "org_ghi456",
+      "unit_related": true,
+      "since": "2025-08-05",
+      "completed":false,
+      "severity": 5,
+      "status": "waiting_tto",
+      "matching": {
+        "ai_suggested_at": "2025-08-06T10:45:00+03:00",
+        "candidates": [
+          {
+            "academic_id": "ac_textile01",
+            "score": 0.89,
+            "reason": [
+              "Güç Elektroniği uzmanlığı",
+              "EMC konusunda deneyim",
+              "NACE kod uyumu: 26.11"
+            ],
+            "criteria": {
+              "keywords_matched": [
+                "EMC",
+                "güç kalitesi",
+                "inverter"
+              ]
+            }
+          }
+        ],
+        "assigned_academic_id": "ac_textile01",
+        "assigned_at": "2025-08-06T10:50:00+03:00"
+      },
+      "created_at": "2025-08-06T10:30:00+03:00",
+      "updated_at": "2025-08-06T10:50:00+03:00"
+    },
+    {
+      "_id": "iss_approved_001",
+      "issue_title": "CNC Tezgah Hassasiyet Sorunu",
+      "issue_description": "Yeni aldığımız CNC tezgahta üretim hassasiyeti istenen toleransları karşılamıyor. ±0.01mm yerine ±0.05mm sapma oluşuyor.",
+      "employee_id": "emp_textile02",
+      "organization_id": "org_0f7c7c33",
+      "unit_related": false,
+      "since": "2025-07-15",
+      "completed":false,
+      "severity": 3,
+      "status": "waiting_tto",
+      "matching": {
+        "ai_suggested_at": "2025-08-01T09:15:00+03:00",
+        "candidates": [
+          {
+            "academic_id": "ac_textile01",
+            "score": 0.81,
+            "reason": [
+              "İmalat mühendisliği uzmanlığı",
+              "Hassasiyet analizi deneyimi"
+            ],
+            "criteria": {
+              "keywords_matched": [
+                "hata analizi",
+                "kök neden analizi"
+              ]
+            }
+          },
+          {
+            "academic_id": "ac_textile01",
+            "score": 0.69,
+            "reason": [
+              "Makine dinamiği deneyimi"
+            ],
+            "criteria": {
+              "keywords_matched": [
+                "titreşim"
+              ]
+            }
+          }
+        ],
+        "assigned_academic_id": "ac_2c98bd77",
+        "assigned_at": "2025-08-01T09:20:00+03:00"
+      },
+      "tto_review": {
+        "tto_user_id": "tto_f3a01",
+        "approved": false,
+        "reject_reason": null,
+        "reviewed_at": "2025-08-01T14:30:00+03:00"
+      },
+      "academic_notification": {
+        "notified_at": "2025-08-01T14:35:00+03:00",
+        "accepted": true,
+        "decline_reason": null,
+        "responded_at": "2025-08-01T15:10:00+03:00"
+      },
+      "created_at": "2025-08-01T09:00:00+03:00",
+      "updated_at": "2025-08-01T15:10:00+03:00"
+    },
+    {
+      "_id": "iss_approved_002",
+      "issue_title": "Elektronik Kart Sıcaklık Problemi",
+      "issue_description": "Geliştirdiğimiz kontrol kartlarında yüksek sıcaklıklarda (>60°C) çalışma sırasında performans düşüklüğü ve bazen sistem donmaları yaşanıyor.",
+      "employee_id": "emp_textile01",
+      "organization_id": "org_ghi456",
+      "unit_related": true,
+      "since": "2025-07-20",
+      "completed":false,
+      "severity": 4,
+      "status": "waiting_academic",
+      "matching": {
+        "ai_suggested_at": "2025-08-02T11:20:00+03:00",
+        "candidates": [
+          {
+            "academic_id": "ac_textile01",
+            "score": 0.87,
+            "reason": [
+              "Kontrol sistemleri uzmanlığı",
+              "Mikroişlemci deneyimi"
+            ],
+            "criteria": {
+              "keywords_matched": [
+                "kontrol sistemleri",
+                "mikroişlemci",
+                "sensör"
+              ]
+            }
+          }
+        ],
+        "assigned_academic_id": "ac_textile01",
+        "assigned_at": "2025-08-02T11:25:00+03:00"
+      },
+      "tto_review": {
+        "tto_user_id": "tto_f3a01",
+        "approved": true,
+        "reject_reason": null,
+        "reviewed_at": "2025-08-02T16:45:00+03:00"
+      },
+      "academic_notification": {
+        "notified_at": "2025-08-02T16:50:00+03:00",
+        "accepted": false,
+        "decline_reason": "Bu ay yoğunluk nedeniyle yeni proje alamıyorum",
+        "responded_at": "2025-08-03T08:30:00+03:00"
+      },
+      "created_at": "2025-08-02T11:00:00+03:00",
+      "updated_at": "2025-08-03T08:30:00+03:00"
+      }
+    ]
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sektör Çalışanı Kayıt | IndustryBridge</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+
+<body class="bg-background text-text-primary">
+<!-- Ortak Navbar -->
+<div id="navbar-container"></div>
+<script type="module" src="/js/navbar.js"></script>
+    <!-- Form -->
+    <section class="form-container container">
+        <div class="form-header">
+            <div class="form-title-wrapper">
+                <h1 class="form-title">Sektör Çalışanı Kayıt</h1>
+            </div>
+            <div class="form-logo-wrapper">
+                <img src="../assets/img/cukurova-teknokent-logo.svg" class="form-logo" />
+            </div>
+        </div>
+
+
+        <form class="grid-form" action="/api/register/sector" method="POST">
+            <div class="form-group">
+                <label>Ad Soyad</label>
+                <input type="text" name="full_name" class="form-input" required>
+            </div>
+            <div class="form-group">
+                <label>Kurum</label>
+                <select name="institution" class="form-input" required>
+                    <option disabled selected>Kurum Seçin</option>
+                    <option>Firma A</option>
+                    <option>Firma B</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Departman</label>
+                <select name="department" id="department" class="form-input" required>
+                    <option value="">Departman seçin</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Ünvan</label>
+                <select name="title" id="title" class="form-input" required>
+                    <option value="">Ünvan seçin</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>E-posta</label>
+                <input type="email" name="email" class="form-input" required>
+            </div>
+            <div class="form-group">
+                <label>Çalışanın Sektörü</label>
+                <select name="sector" id="sector" class="form-input" required>
+                    <option value="">Sektör seçin</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Telefon</label>
+                <input type="tel" name="phone" class="form-input">
+            </div>
+            <div class="form-group">
+                <label>NACE Kodu</label>
+                <select name="nace_code" id="nace_code" class="form-input">
+                    <option value="">NACE kodu seçin</option>
+                </select>
+            </div>
+
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">Kaydet</button>
+                <button type="reset" class="btn-secondary">İptal</button>
+            </div>
+        </form>
+    </section>
+
+    <script src="../js/sector-register-form.js"></script>
+<div id="footer-container"></div>
+<script src="../js/footer.js"></script>
+
+</body>
+
+</html>
